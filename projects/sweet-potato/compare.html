@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红薯怎么做更甜 · 乡村 AI 计划</title>
+<style>
+  :root { color-scheme: light; font: 17px/1.6 system-ui, sans-serif; background: #fcf8ee; color: #30261f; }
+  body { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { line-height: 1.2; margin: .5rem 0; }
+  h2 { font-size: 1.2rem; }
+  label { display: block; font-weight: bold; }
+  select { font: inherit; padding: .5rem; max-width: 100%; }
+  table { width: 100%; border-collapse: collapse; background: #fffdf8; }
+  th, td { text-align: left; padding: .65rem; border-bottom: 1px solid #e0d2c0; }
+  td:last-child { font-variant-numeric: tabular-nums; }
+  a { color: #823814; }
+</style>
+<main>
+  <header><p>乡村 AI 计划</p><h1>红薯怎么做更甜</h1>
+  <p>查 4 个红薯品种在一项公开研究中的甜度指数。</p></header>
+  <label for="variety">红薯品种</label>
+  <select id="variety">
+    <option value="jinyu">Jinyu</option>
+    <option value="xinxiang">Xinxiang</option>
+    <option value="yuzishu263">Yuzishu263</option>
+    <option value="zimei">Zimei</option>
+  </select>
+  <h2 id="summary" aria-live="polite"></h2>
+  <table aria-label="所选品种不同处理方式的甜度指数">
+    <thead><tr><th scope="col">处理方式</th><th scope="col">甜度指数</th></tr></thead>
+    <tbody id="results"></tbody>
+  </table>
+  <p>指数由论文根据测得的糖组分计算，数值越高表示该实验中的估算甜度越高。指数属于该研究的具体样品与条件，无法用于预测手上某一根红薯的甜度。</p>
+  <p>研究条件为 200 °C 烤 45 分钟，水沸后蒸或煮 28 分钟。数据取自 <a href="https://doi.org/10.1371/journal.pone.0182604.t003">Wei 等（2017），PLOS ONE 表 3（CC0）</a>，仅摘录指数均值。</p>
+  <noscript>请启用 JavaScript 查看对照结果。</noscript>
+</main>
+<script>
+  const methods = ['生样（对照）', '烤', '煮', '蒸'];
+  const scores = {
+    jinyu: [0.77, 6.50, 3.57, 4.40],
+    xinxiang: [0.62, 2.60, 1.75, 4.03],
+    yuzishu263: [0.43, 2.90, 2.37, 3.60],
+    zimei: [0.50, 1.80, 4.12, 2.74],
+  };
+
+  const variety = document.querySelector('#variety');
+  const summary = document.querySelector('#summary');
+  const results = document.querySelector('#results');
+
+  function render() {
+    const values = scores[variety.value];
+    const cookedScores = values.slice(1);
+    const bestIndex = cookedScores.indexOf(Math.max(...cookedScores)) + 1;
+    summary.textContent = '这组数据中，' + methods[bestIndex] + '的甜度指数最高';
+    const rows = values.map((value, index) => {
+      const row = document.createElement('tr');
+      const method = document.createElement('th');
+      const score = document.createElement('td');
+      method.scope = 'row';
+      method.textContent = methods[index];
+      score.textContent = value.toFixed(2);
+      row.append(method, score);
+      return row;
+    });
+    results.replaceChildren(...rows);
+  }
+
+  variety.addEventListener('change', render);
+  render();
+</script>
+</html>
