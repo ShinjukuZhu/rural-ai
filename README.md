@@ -2,19 +2,21 @@
 
 # 乡村 AI 计划 · Rural AI
 
-**从家乡出发，把 AI 做进乡村日常。**
+**从乡村需求出发，把 AI 做进日常。**
 
 一个面向中国乡村的开放协作社区。我们把农户、乡村经营者和居民遇到的具体问题，变成研究者和开发者能一起解决、当地人能长期使用的工具。
 
 [访问社区官网](https://shinjukuzhu.github.io/rural-ai/) · [了解我们的蓝图](#我们的蓝图) · [参与共建](#参与共建) · [项目进展](#项目进展)
 
-<img src="docs/field.jpg" alt="广西龙胜梯田" width="920">
+<img src="docs/xuzhou-suining.jpg" alt="俯瞰徐州睢宁的庆安水库、周边农田和村落" width="920">
 
-<sub>广西龙胜梯田 · <a href="https://commons.wikimedia.org/wiki/File:Paddy_field_Longsheng.JPG">Drolexandre / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></sub>
+<sub>江苏徐州睢宁 · 庆安水库及周边农田 · <a href="https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%8B%8F%E7%9D%A2%E5%AE%81%E5%BA%86%E5%AE%89%E6%B0%B4%E5%BA%93%E8%88%AA%E6%8B%8D%2C_2023-02-20.jpg">Siyuwj / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（缩放压缩）</sub>
 
 </div>
 
 ## 我们的蓝图
+
+[![乡村 AI 开放协作框架。生产与采购、加工与经营、乡村公共服务共用四步流程：听现场、做原型、做对照、开源复用，并根据现场反馈迭代。设计约束包括低成本、手机可用、兼顾弱网和个人信息征得同意。](docs/rural-ai-blueprint.png)](docs/rural-ai-blueprint.png)
 
 | 方向 | 从哪些问题开始 |
 | --- | --- |
