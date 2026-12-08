@@ -8,9 +8,9 @@
 
 [访问社区官网](https://shinjukuzhu.github.io/rural-ai/) · [了解我们的蓝图](#我们的蓝图) · [参与共建](#参与共建) · [项目进展](#项目进展)
 
-<img src="docs/xuzhou-suining.jpg" alt="俯瞰徐州睢宁的庆安水库、周边农田和村落" width="920">
+<img src="docs/luoma-lake-yaowan.jpg" alt="骆马湖西岸的徐州新沂窑湾古镇，传统院落里成排的陶缸" width="920">
 
-<sub>江苏徐州睢宁 · 庆安水库及周边农田 · <a href="https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%8B%8F%E7%9D%A2%E5%AE%81%E5%BA%86%E5%AE%89%E6%B0%B4%E5%BA%93%E8%88%AA%E6%8B%8D%2C_2023-02-20.jpg">Siyuwj / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（缩放压缩）</sub>
+<sub>骆马湖西岸 · 徐州新沂窑湾古镇 · <a href="https://commons.wikimedia.org/wiki/File:%E7%AA%91%E6%B9%BE%E5%8F%A4%E9%95%87_-_panoramio.jpg">WeelStone / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（重新压缩）</sub>
 
 </div>
 
